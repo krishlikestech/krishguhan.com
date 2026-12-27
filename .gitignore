@@ -1,0 +1,6 @@
+.env
+*.key
+*.pem
+*.crt
+*.csr
+.DS_Store
